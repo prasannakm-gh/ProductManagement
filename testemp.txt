@@ -1,0 +1,5 @@
+This is the test file for DB Creation and it is for emp table
+Emp No
+Emp Name
+Emp Sal
+Emp Bonus
