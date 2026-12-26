@@ -1,0 +1,14 @@
+name: Hello New Action
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello Message
+        run: echo "hello new action"
